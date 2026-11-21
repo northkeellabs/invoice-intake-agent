@@ -230,3 +230,7 @@ Not implemented because no official source publishes it: the UK VAT number check
 ## Disclaimer
 
 Independent project. Not affiliated with, endorsed by or sponsored by Less Annoying CRM, Xero or HMRC. Harbour Lane Bakery (Demo) and all suppliers, people, bank details, VAT numbers and documents in this repository are fictional, and any resemblance to real ones is coincidental. Not accounting, tax or legal advice. Provided as-is under the MIT License.
+
+---
+
+Built by [Northkeel Labs](https://northkeellabs.com): AI agents and MCP servers that run inside your own systems.
