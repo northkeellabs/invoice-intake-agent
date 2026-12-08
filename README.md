@@ -233,4 +233,4 @@ Independent project. Not affiliated with, endorsed by or sponsored by Less Annoy
 
 ---
 
-Built by [Northkeel Labs](https://northkeellabs.com): AI agents and MCP servers that run inside your own systems.
+Built by [Northkeel Labs](https://northkeellabs.com), an applied AI lab. We build everything from AI agents and automations to data pipelines, 3D and custom software, for businesses worldwide.
